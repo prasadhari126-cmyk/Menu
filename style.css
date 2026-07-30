@@ -1,0 +1,114 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#111;
+color:white;
+}
+
+header{
+text-align:center;
+padding:40px;
+background:#222;
+}
+
+header h1{
+font-size:45px;
+color:gold;
+}
+
+header p{
+font-size:20px;
+color:#ddd;
+}
+
+section{
+padding:30px;
+}
+
+h2{
+margin:40px 0 20px;
+color:gold;
+text-align:center;
+font-size:32px;
+}
+
+.menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+width:240px;
+background:#1b1b1b;
+border-radius:15px;
+overflow:hidden;
+transition:.3s;
+box-shadow:0 0 15px rgba(255,215,0,.2);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px gold;
+}
+
+.photo{
+width:240px;
+height:260px;
+overflow:hidden;
+}
+
+.photo img{
+width:1536px;
+position:relative;
+}
+
+/* Top Row */
+
+.paneer img{left:0;top:0;}
+.bbqveg img{left:-255px;top:0;}
+.tacosveg img{left:-510px;top:0;}
+.fish img{left:-790px;top:0;}
+.chicken img{left:-1045px;top:0;}
+.tacosnon img{left:-1300px;top:0;}
+
+/* Middle Row */
+
+.tahchin img{left:0;top:-355px;}
+.sushi img{left:-255px;top:-355px;}
+.dolma img{left:-510px;top:-355px;}
+.taftoon img{left:-760px;top:-355px;}
+.curry img{left:-1015px;top:-355px;}
+.garlic img{left:-1270px;top:-355px;}
+.mutton img{left:-1515px;top:-355px;}
+
+/* Bottom Row */
+
+.ghevar img{
+left:-250px;
+top:-685px;
+}
+
+.cannoli img{
+left:-780px;
+top:-685px;
+}
+
+.card h3{
+padding:15px;
+text-align:center;
+font-size:20px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#222;
+margin-top:40px;
+}
